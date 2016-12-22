@@ -25,13 +25,13 @@ http://65apps.com/images/testTask.json
 
 # Использованные библиотеки
 
-Moxy
-RxJava
-Retrofit 2
-Dagger 2
-Picasso
-Gson
-ButterKnife
-Annimon Stream API
-Retrolambda
-ORMLite
+* Moxy
+* RxJava
+* Retrofit 2
+* Dagger 2
+* Picasso
+* Gson
+* ButterKnife
+* Annimon Stream API
+* Retrolambda
+* ORMLite
