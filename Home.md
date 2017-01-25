@@ -101,4 +101,4 @@ http://65apps.com/images/testTask.json
 
 # Обфускация
 
-![](https://www.dropbox.com/s/2ewjdout4cqg1gw/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202017-01-26%2003.42.05.png?dl=0)
+[Скриншот](https://www.dropbox.com/s/2ewjdout4cqg1gw/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202017-01-26%2003.42.05.png?dl=0)
